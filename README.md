@@ -1,4 +1,4 @@
-# Machine-learning-Python
+# MLP Classifier
 Machine Learning models applied on an Excel dataset using Python on Google Colab.
 
 The Breast Cancer Wisconsin Dataset consists of information about breast cancer tumours. It was created by Dr. William H. Wolberg. This dataset was created to assist researchers with classifying tumours as either M (Malignant) or B (Benign).
